@@ -3,7 +3,7 @@
 
 package:
   name: r-rcdd
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dbcb408a2db4005139550b9dcebd0c27138dc3fd726d9d3efda57c2ba9d8d20d
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
